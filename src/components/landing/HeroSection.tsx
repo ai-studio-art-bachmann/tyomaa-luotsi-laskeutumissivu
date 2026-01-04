@@ -3,7 +3,7 @@ import { Play, Calendar, Check, Star } from "lucide-react";
 
 export const HeroSection = () => {
   return (
-    <section className="relative min-h-screen flex items-center pt-16 lg:pt-20 overflow-hidden">
+    <section className="relative min-h-[85vh] lg:min-h-screen flex items-center pt-20 lg:pt-20 overflow-hidden">
       {/* Background gradient */}
       <div className="absolute inset-0 hero-gradient" />
       <div className="absolute top-1/4 left-1/4 w-96 h-96 bg-primary/10 rounded-full blur-3xl" />
@@ -105,7 +105,7 @@ export const HeroSection = () => {
               </div>
               
               {/* Floating card */}
-              <div className="absolute -right-4 top-1/3 glass-card p-4 rounded-xl animate-float">
+              <div className="absolute -left-8 -bottom-4 glass-card p-4 rounded-xl animate-float">
                 <div className="flex items-center gap-3">
                   <div className="w-10 h-10 bg-surface rounded-lg" />
                   <div>

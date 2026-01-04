@@ -20,7 +20,7 @@ const problems = [
 
 export const ProblemSection = () => {
   return (
-    <section className="py-12 lg:py-20 relative">
+    <section className="py-8 lg:py-16 relative">
       <div className="section-container">
         <div className="text-center mb-8 lg:mb-12">
           <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-foreground mb-3">
@@ -54,7 +54,7 @@ export const ProblemSection = () => {
         <div className="mt-8 lg:mt-12 text-center">
           <div className="inline-block glass-card px-6 py-4 rounded-xl">
             <div className="text-3xl lg:text-4xl font-bold gradient-text-green mb-1">
-              48 mrd €
+              21 mrd €
             </div>
             <p className="text-sm text-muted-foreground">
               Suomen rakennusmarkkina — valtava potentiaali tehostamiselle
