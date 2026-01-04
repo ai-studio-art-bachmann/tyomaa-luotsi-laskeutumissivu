@@ -39,7 +39,7 @@ export const DemoSection = () => {
               </div>
               
               {/* Video area */}
-              <div className="relative bg-card rounded-lg aspect-video flex items-center justify-center group cursor-pointer overflow-hidden">
+              <a href="https://tyomaa-pilotti-next-mvp-1.netlify.app/analyses" target="_blank" rel="noopener noreferrer" className="relative bg-card rounded-lg aspect-video flex items-center justify-center group cursor-pointer overflow-hidden block">
                 {/* Placeholder content */}
                 <div className="absolute inset-0 bg-gradient-to-br from-surface to-card" />
                 
@@ -71,7 +71,7 @@ export const DemoSection = () => {
                     <span className="text-[10px] text-muted-foreground">Tänään</span>
                   </div>
                 </div>
-              </div>
+              </a>
               
               {/* Progress bar */}
               <div className="mt-3 flex items-center gap-3">
