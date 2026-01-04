@@ -3,58 +3,56 @@ import { Play, Calendar, Check, Star } from "lucide-react";
 
 export const HeroSection = () => {
   return (
-    <section className="relative min-h-screen flex items-center pt-20 lg:pt-24 overflow-hidden">
+    <section className="relative min-h-screen flex items-center pt-16 lg:pt-20 overflow-hidden">
       {/* Background gradient */}
       <div className="absolute inset-0 hero-gradient" />
       <div className="absolute top-1/4 left-1/4 w-96 h-96 bg-primary/10 rounded-full blur-3xl" />
       <div className="absolute bottom-1/4 right-1/4 w-80 h-80 bg-secondary/10 rounded-full blur-3xl" />
       
-      <div className="section-container relative z-10 py-12 lg:py-20">
-        <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+      <div className="section-container relative z-10 py-8 lg:py-16">
+        <div className="grid lg:grid-cols-2 gap-8 lg:gap-12 items-center">
           {/* Left Content */}
-          <div className="space-y-8">
+          <div className="space-y-6 text-center lg:text-left">
             {/* Trust Badge */}
-            <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-surface/60 backdrop-blur-sm border border-border/50 text-sm">
-              <Star className="w-4 h-4 text-yellow-500 fill-yellow-500" />
+            <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-surface/60 backdrop-blur-sm border border-border/50 text-xs sm:text-sm">
+              <Star className="w-3.5 h-3.5 text-yellow-500 fill-yellow-500" />
               <span className="text-muted-foreground">
-                Suomalainen AI-ratkaisu | Tuotantovalmis MVP | 100/100 Stakeholder-arvio
+                Suomalainen AI-ratkaisu | MVP | 100/100 Stakeholder-arvio
               </span>
             </div>
 
             {/* Headline */}
-            <div className="space-y-4">
-              <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold leading-tight text-foreground">
-                Työmaakierrokset ja työvoimapyynnöt valmiina
-                <span className="block gradient-text-green mt-2">
-                  ilman kirjoittamista
-                </span>
+            <div className="space-y-3">
+              <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-extrabold leading-[1.15] text-foreground">
+                Työmaakierrokset ja työvoimapyynnöt valmiina —{" "}
+                <span className="gradient-text-green">ilman kirjoittamista</span>
               </h1>
               
-              <p className="text-lg lg:text-xl text-muted-foreground max-w-xl leading-relaxed">
-                Säästä 90% ajasta dokumentoinnissa. Työmaa-Luotsi muuttaa videosi ja puheesi rakenteisiksi raporteiksi ja työvoimatilauksiksi automaattisesti.
+              <p className="text-sm sm:text-base lg:text-lg text-muted-foreground max-w-xl mx-auto lg:mx-0 leading-relaxed">
+                Säästä 90% ajasta dokumentoinnissa. Työmaa-Luotsi muuttaa videosi ja puheesi rakenteisiksi raporteiksi ja työvoimatilauksiksi.
               </p>
             </div>
 
             {/* CTA Buttons */}
-            <div className="flex flex-col sm:flex-row gap-4">
-              <Button variant="hero" size="xl" className="group">
+            <div className="flex flex-col sm:flex-row gap-3 justify-center lg:justify-start">
+              <Button variant="hero" size="lg" className="group">
                 <Play className="w-5 h-5 group-hover:scale-110 transition-transform" />
                 Katso 2 min demo
               </Button>
-              <Button variant="hero-outline" size="xl">
+              <Button variant="hero-outline" size="lg">
                 <Calendar className="w-5 h-5" />
                 Varaa esittely
               </Button>
             </div>
 
             {/* Trust Indicators */}
-            <div className="flex flex-wrap gap-6 pt-4">
+            <div className="flex flex-wrap gap-4 justify-center lg:justify-start pt-2">
               <div className="flex items-center gap-2 text-sm text-muted-foreground">
-                <Check className="w-5 h-5 text-primary" />
+                <Check className="w-4 h-4 text-primary" />
                 GDPR-yhteensopiva
               </div>
               <div className="flex items-center gap-2 text-sm text-muted-foreground">
-                <Check className="w-5 h-5 text-primary" />
+                <Check className="w-4 h-4 text-primary" />
                 Suomen kieli natiivisti
               </div>
             </div>

@@ -38,29 +38,29 @@ const faqs = [
 
 export const FAQSection = () => {
   return (
-    <section id="kysymykset" className="py-20 lg:py-32">
+    <section id="kysymykset" className="py-12 lg:py-20">
       <div className="section-container">
-        <div className="text-center mb-16">
-          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-foreground mb-4">
+        <div className="text-center mb-8 lg:mb-12">
+          <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-foreground mb-3">
             Usein kysytyt kysymykset
           </h2>
-          <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
+          <p className="text-base lg:text-lg text-muted-foreground max-w-2xl mx-auto">
             Etkö löytänyt vastausta? Ota yhteyttä ja autamme mielellämme.
           </p>
         </div>
 
-        <div className="max-w-3xl mx-auto">
-          <Accordion type="single" collapsible className="space-y-4">
+        <div className="max-w-2xl mx-auto">
+          <Accordion type="single" collapsible className="space-y-2">
             {faqs.map((faq, index) => (
               <AccordionItem
                 key={index}
                 value={`item-${index}`}
-                className="glass-card px-6 rounded-xl border-none"
+                className="glass-card px-4 lg:px-5 rounded-lg border-none"
               >
-                <AccordionTrigger className="text-left text-foreground font-semibold hover:text-primary hover:no-underline py-6">
+                <AccordionTrigger className="text-left text-sm lg:text-base text-foreground font-semibold hover:text-primary hover:no-underline py-4">
                   {faq.question}
                 </AccordionTrigger>
-                <AccordionContent className="text-muted-foreground pb-6 leading-relaxed">
+                <AccordionContent className="text-sm text-muted-foreground pb-4 leading-relaxed">
                   {faq.answer}
                 </AccordionContent>
               </AccordionItem>

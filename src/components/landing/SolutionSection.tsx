@@ -49,45 +49,45 @@ const features = [
 
 export const SolutionSection = () => {
   return (
-    <section id="ominaisuudet" className="py-20 lg:py-32 relative">
+    <section id="ominaisuudet" className="py-12 lg:py-20 relative">
       {/* Background glow */}
-      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] bg-primary/5 rounded-full blur-3xl pointer-events-none" />
+      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-primary/5 rounded-full blur-3xl pointer-events-none" />
       
       <div className="section-container relative z-10">
-        <div className="text-center mb-16">
-          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-foreground mb-4">
+        <div className="text-center mb-8 lg:mb-12">
+          <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-foreground mb-3">
             Työmaa-Luotsi: Mestarin digitaalinen oikea käsi
           </h2>
-          <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
+          <p className="text-base lg:text-lg text-muted-foreground max-w-2xl mx-auto">
             Älä kirjoita. Puhu. Anna tekoälyn hoitaa loput.
           </p>
-          <div className="w-20 h-1 bg-primary mx-auto mt-6 rounded-full" />
+          <div className="w-16 h-1 bg-primary mx-auto mt-4 rounded-full" />
         </div>
 
-        <div className="grid lg:grid-cols-2 gap-8">
+        <div className="grid lg:grid-cols-2 gap-4 lg:gap-6">
           {features.map((feature, index) => (
             <div
               key={index}
-              className="glass-card p-6 lg:p-8 hover-lift group"
+              className="glass-card p-5 lg:p-6 hover-lift group"
             >
               {/* Badge */}
-              <span className="inline-block px-3 py-1.5 bg-primary/20 text-primary text-sm font-medium rounded-full mb-6">
+              <span className="inline-block px-2.5 py-1 bg-primary/20 text-primary text-xs font-medium rounded-full mb-4">
                 {feature.badge}
               </span>
               
               {/* Content */}
-              <h3 className="text-xl lg:text-2xl font-bold text-foreground mb-4">
+              <h3 className="text-lg lg:text-xl font-bold text-foreground mb-2">
                 {feature.title}
               </h3>
-              <p className="text-muted-foreground leading-relaxed mb-6">
+              <p className="text-sm text-muted-foreground leading-relaxed mb-4">
                 {feature.description}
               </p>
               
               {/* Benefits */}
-              <ul className="space-y-3">
+              <ul className="space-y-2">
                 {feature.benefits.map((benefit, i) => (
-                  <li key={i} className="flex items-center gap-3 text-muted-foreground">
-                    <Check className="w-5 h-5 text-primary flex-shrink-0" />
+                  <li key={i} className="flex items-center gap-2 text-sm text-muted-foreground">
+                    <Check className="w-4 h-4 text-primary flex-shrink-0" />
                     <span>{benefit}</span>
                   </li>
                 ))}
