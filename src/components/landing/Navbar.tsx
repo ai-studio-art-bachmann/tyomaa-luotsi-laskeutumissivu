@@ -38,9 +38,11 @@ export const Navbar = () => {
 
           {/* CTA Button */}
           <div className="hidden md:block">
-            <Button variant="hero" size="default">
-              Kokeile ilmaiseksi
-            </Button>
+            <a href="https://tyomaa-pilotti-next-mvp-1.netlify.app/" target="_blank" rel="noopener noreferrer">
+              <Button variant="hero" size="default">
+                Kokeile ilmaiseksi
+              </Button>
+            </a>
           </div>
 
           {/* Mobile Menu Button */}
@@ -67,9 +69,11 @@ export const Navbar = () => {
                   {link.label}
                 </a>
               ))}
-              <Button variant="hero" size="default" className="w-full mt-2">
-                Kokeile ilmaiseksi
-              </Button>
+              <a href="https://tyomaa-pilotti-next-mvp-1.netlify.app/" target="_blank" rel="noopener noreferrer">
+                <Button variant="hero" size="default" className="w-full mt-2">
+                  Kokeile ilmaiseksi
+                </Button>
+              </a>
             </div>
           </div>
         )}
