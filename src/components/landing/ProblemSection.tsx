@@ -50,8 +50,8 @@ export const ProblemSection = () => {
           ))}
         </div>
 
-        {/* Statistic */}
-        <div className="mt-8 lg:mt-12 text-center">
+        {/* Statistic - centered between sections */}
+        <div className="mt-12 lg:mt-16 mb-4 lg:mb-8 text-center">
           <div className="inline-block glass-card px-6 py-4 rounded-xl">
             <div className="text-3xl lg:text-4xl font-bold gradient-text-green mb-1">
               21 mrd €
