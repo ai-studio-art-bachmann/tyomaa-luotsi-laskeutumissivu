@@ -23,7 +23,7 @@ export const HeroSection = () => {
 
             {/* Headline */}
             <div className="space-y-3">
-              <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-extrabold leading-[1.15] text-foreground">
+              <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-extrabold leading-[1.35] text-foreground">
                 Työmaakierrokset ja työvoimapyynnöt valmiina —{" "}
                 <span className="gradient-text-green">ilman kirjoittamista</span>
               </h1>
