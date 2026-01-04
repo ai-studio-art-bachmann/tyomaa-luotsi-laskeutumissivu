@@ -5,7 +5,6 @@ import { SolutionSection } from "@/components/landing/SolutionSection";
 import { HowItWorksSection } from "@/components/landing/HowItWorksSection";
 import { BenefitsSection } from "@/components/landing/BenefitsSection";
 import { DemoSection } from "@/components/landing/DemoSection";
-import { TestimonialsSection } from "@/components/landing/TestimonialsSection";
 import { PricingSection } from "@/components/landing/PricingSection";
 import { FAQSection } from "@/components/landing/FAQSection";
 import { CTASection } from "@/components/landing/CTASection";
@@ -22,7 +21,6 @@ const Index = () => {
         <HowItWorksSection />
         <BenefitsSection />
         <DemoSection />
-        <TestimonialsSection />
         <PricingSection />
         <FAQSection />
         <CTASection />
