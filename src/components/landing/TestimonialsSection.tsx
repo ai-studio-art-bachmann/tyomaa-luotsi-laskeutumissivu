@@ -23,44 +23,44 @@ const testimonials = [
 
 export const TestimonialsSection = () => {
   return (
-    <section className="py-20 lg:py-32 relative">
+    <section className="py-12 lg:py-20 relative">
       {/* Background glow */}
-      <div className="absolute top-1/2 left-0 w-96 h-96 bg-primary/5 rounded-full blur-3xl pointer-events-none" />
+      <div className="absolute top-1/2 left-0 w-64 h-64 bg-primary/5 rounded-full blur-3xl pointer-events-none" />
       
       <div className="section-container relative z-10">
-        <div className="text-center mb-16">
-          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-foreground mb-4">
+        <div className="text-center mb-8 lg:mb-12">
+          <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-foreground mb-3">
             Mitä asiakkaat sanovat
           </h2>
-          <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
+          <p className="text-base lg:text-lg text-muted-foreground max-w-2xl mx-auto">
             Kuuntele rakennusalan ammattilaisten kokemuksia
           </p>
         </div>
 
-        <div className="grid md:grid-cols-3 gap-6 lg:gap-8">
+        <div className="grid md:grid-cols-3 gap-4 lg:gap-6">
           {testimonials.map((testimonial, index) => (
             <div
               key={index}
-              className="glass-card p-6 lg:p-8 hover-lift relative"
+              className="glass-card p-5 lg:p-6 hover-lift relative"
             >
               {/* Quote icon */}
-              <Quote className="w-10 h-10 text-primary/30 mb-4" />
+              <Quote className="w-8 h-8 text-primary/30 mb-3" />
               
               {/* Quote text */}
-              <p className="text-foreground leading-relaxed mb-6 italic">
+              <p className="text-sm text-foreground leading-relaxed mb-4 italic">
                 "{testimonial.quote}"
               </p>
               
               {/* Author */}
-              <div className="flex items-center gap-4">
-                <div className="w-12 h-12 rounded-full bg-primary/20 flex items-center justify-center">
-                  <span className="text-lg font-bold text-primary">
+              <div className="flex items-center gap-3">
+                <div className="w-10 h-10 rounded-full bg-primary/20 flex items-center justify-center">
+                  <span className="text-base font-bold text-primary">
                     {testimonial.name.charAt(0)}
                   </span>
                 </div>
                 <div>
-                  <p className="font-semibold text-foreground">{testimonial.name}</p>
-                  <p className="text-sm text-muted-foreground">
+                  <p className="text-sm font-semibold text-foreground">{testimonial.name}</p>
+                  <p className="text-xs text-muted-foreground">
                     {testimonial.title}, {testimonial.company}
                   </p>
                 </div>

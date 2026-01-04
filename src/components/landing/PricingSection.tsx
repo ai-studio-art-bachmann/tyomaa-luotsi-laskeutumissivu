@@ -56,66 +56,66 @@ const plans = [
 
 export const PricingSection = () => {
   return (
-    <section id="hinnoittelu" className="py-20 lg:py-32 bg-surface/30">
+    <section id="hinnoittelu" className="py-12 lg:py-20 bg-surface/30">
       <div className="section-container">
-        <div className="text-center mb-16">
-          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-foreground mb-4">
+        <div className="text-center mb-8 lg:mb-12">
+          <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-foreground mb-3">
             Valitse sinulle sopiva paketti
           </h2>
-          <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
+          <p className="text-base lg:text-lg text-muted-foreground max-w-2xl mx-auto">
             Aloita ilmaisella 14 päivän kokeilujaksolla. Ei luottokorttia tarvita.
           </p>
         </div>
 
-        <div className="grid md:grid-cols-3 gap-6 lg:gap-8 max-w-6xl mx-auto">
+        <div className="grid md:grid-cols-3 gap-4 lg:gap-6 max-w-5xl mx-auto">
           {plans.map((plan, index) => (
             <div
               key={index}
-              className={`glass-card p-6 lg:p-8 relative hover-lift ${
+              className={`glass-card p-5 lg:p-6 relative hover-lift ${
                 plan.popular ? "border-primary glow-primary-sm" : ""
               }`}
             >
               {/* Popular badge */}
               {plan.popular && (
-                <div className="absolute -top-3 left-1/2 -translate-x-1/2">
-                  <span className="px-4 py-1.5 bg-primary text-primary-foreground text-sm font-semibold rounded-full">
+                <div className="absolute -top-2.5 left-1/2 -translate-x-1/2">
+                  <span className="px-3 py-1 bg-primary text-primary-foreground text-xs font-semibold rounded-full">
                     Suosituin
                   </span>
                 </div>
               )}
               
               {/* Header */}
-              <div className="text-center mb-6">
-                <p className="text-sm text-muted-foreground mb-2">{plan.audience}</p>
-                <h3 className="text-2xl font-bold text-foreground mb-2">{plan.name}</h3>
+              <div className="text-center mb-4">
+                <p className="text-xs text-muted-foreground mb-1">{plan.audience}</p>
+                <h3 className="text-xl font-bold text-foreground mb-2">{plan.name}</h3>
                 <div className="flex items-baseline justify-center gap-1">
                   {plan.price.includes("Pyydä") ? (
-                    <span className="text-3xl lg:text-4xl font-bold gradient-text-green">
+                    <span className="text-2xl lg:text-3xl font-bold gradient-text-green">
                       {plan.price}
                     </span>
                   ) : (
                     <>
-                      <span className="text-4xl lg:text-5xl font-bold gradient-text-green">
-                        {plan.price} EUR
+                      <span className="text-3xl lg:text-4xl font-bold gradient-text-green">
+                        {plan.price}€
                       </span>
-                      <span className="text-muted-foreground">{plan.period}</span>
+                      <span className="text-xs text-muted-foreground">{plan.period}</span>
                     </>
                   )}
                 </div>
               </div>
               
               {/* Features */}
-              <ul className="space-y-3 mb-8">
+              <ul className="space-y-2 mb-5">
                 {plan.features.map((feature, i) => (
-                  <li key={i} className="flex items-center gap-3 text-muted-foreground">
-                    <Check className="w-5 h-5 text-primary flex-shrink-0" />
+                  <li key={i} className="flex items-center gap-2 text-sm text-muted-foreground">
+                    <Check className="w-4 h-4 text-primary flex-shrink-0" />
                     <span>{feature}</span>
                   </li>
                 ))}
               </ul>
               
               {/* CTA */}
-              <Button variant={plan.variant} size="lg" className="w-full">
+              <Button variant={plan.variant} size="default" className="w-full">
                 {plan.cta}
               </Button>
             </div>
@@ -123,13 +123,13 @@ export const PricingSection = () => {
         </div>
 
         {/* Money back guarantee */}
-        <div className="mt-16 text-center">
-          <div className="inline-flex items-center gap-4 glass-card px-8 py-6 rounded-2xl">
-            <Shield className="w-10 h-10 text-secondary" />
+        <div className="mt-8 lg:mt-12 text-center">
+          <div className="inline-flex items-center gap-3 glass-card px-5 py-4 rounded-xl">
+            <Shield className="w-8 h-8 text-secondary flex-shrink-0" />
             <div className="text-left">
-              <h4 className="text-lg font-bold text-foreground">30 päivän rahat takaisin -takuu</h4>
-              <p className="text-sm text-muted-foreground">
-                Jos et ole täysin tyytyväinen, palautamme rahasi. Ei kysymyksiä.
+              <h4 className="text-sm font-bold text-foreground">30 päivän rahat takaisin -takuu</h4>
+              <p className="text-xs text-muted-foreground">
+                Jos et ole täysin tyytyväinen, palautamme rahasi.
               </p>
             </div>
           </div>

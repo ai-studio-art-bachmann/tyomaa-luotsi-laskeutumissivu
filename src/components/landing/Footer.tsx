@@ -22,47 +22,47 @@ const footerLinks = {
 
 export const Footer = () => {
   return (
-    <footer className="py-16 bg-surface/50 border-t border-border/50">
+    <footer className="py-10 lg:py-12 bg-surface/50 border-t border-border/50">
       <div className="section-container">
-        <div className="grid md:grid-cols-2 lg:grid-cols-5 gap-12 mb-12">
+        <div className="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-5 gap-8 mb-8">
           {/* Brand */}
-          <div className="lg:col-span-2">
-            <a href="#" className="flex items-center gap-3 mb-4">
-              <div className="w-10 h-10 rounded-lg bg-primary flex items-center justify-center">
-                <Mountain className="w-6 h-6 text-primary-foreground" />
+          <div className="col-span-2 lg:col-span-2">
+            <a href="#" className="flex items-center gap-2 mb-3">
+              <div className="w-8 h-8 rounded-lg bg-primary flex items-center justify-center">
+                <Mountain className="w-5 h-5 text-primary-foreground" />
               </div>
-              <span className="text-xl font-bold text-foreground">Työmaa-Luotsi</span>
+              <span className="text-lg font-bold text-foreground">Työmaa-Luotsi</span>
             </a>
-            <p className="text-muted-foreground mb-6 max-w-sm leading-relaxed">
-              AI-pohjainen dokumentointiratkaisu suomalaisille rakennusmestarille. Säästä aikaa, paranna laatua.
+            <p className="text-sm text-muted-foreground mb-4 max-w-xs leading-relaxed">
+              AI-pohjainen dokumentointiratkaisu suomalaisille rakennusmestarille.
             </p>
-            <div className="flex gap-4">
+            <div className="flex gap-3">
               <a
                 href="#"
-                className="w-10 h-10 rounded-lg bg-surface flex items-center justify-center text-muted-foreground hover:text-primary hover:bg-surface-elevated transition-colors"
+                className="w-8 h-8 rounded-lg bg-surface flex items-center justify-center text-muted-foreground hover:text-primary hover:bg-surface-elevated transition-colors"
                 aria-label="LinkedIn"
               >
-                <Linkedin className="w-5 h-5" />
+                <Linkedin className="w-4 h-4" />
               </a>
               <a
                 href="#"
-                className="w-10 h-10 rounded-lg bg-surface flex items-center justify-center text-muted-foreground hover:text-primary hover:bg-surface-elevated transition-colors"
+                className="w-8 h-8 rounded-lg bg-surface flex items-center justify-center text-muted-foreground hover:text-primary hover:bg-surface-elevated transition-colors"
                 aria-label="Twitter"
               >
-                <Twitter className="w-5 h-5" />
+                <Twitter className="w-4 h-4" />
               </a>
             </div>
           </div>
 
           {/* Product Links */}
           <div>
-            <h4 className="font-semibold text-foreground mb-4">Tuote</h4>
-            <ul className="space-y-3">
+            <h4 className="text-sm font-semibold text-foreground mb-3">Tuote</h4>
+            <ul className="space-y-2">
               {footerLinks.product.map((link) => (
                 <li key={link.label}>
                   <a
                     href={link.href}
-                    className="text-muted-foreground hover:text-foreground transition-colors"
+                    className="text-sm text-muted-foreground hover:text-foreground transition-colors"
                   >
                     {link.label}
                   </a>
@@ -73,13 +73,13 @@ export const Footer = () => {
 
           {/* Company Links */}
           <div>
-            <h4 className="font-semibold text-foreground mb-4">Yritys</h4>
-            <ul className="space-y-3">
+            <h4 className="text-sm font-semibold text-foreground mb-3">Yritys</h4>
+            <ul className="space-y-2">
               {footerLinks.company.map((link) => (
                 <li key={link.label}>
                   <a
                     href={link.href}
-                    className="text-muted-foreground hover:text-foreground transition-colors"
+                    className="text-sm text-muted-foreground hover:text-foreground transition-colors"
                   >
                     {link.label}
                   </a>
@@ -90,13 +90,13 @@ export const Footer = () => {
 
           {/* Legal Links */}
           <div>
-            <h4 className="font-semibold text-foreground mb-4">Laki</h4>
-            <ul className="space-y-3">
+            <h4 className="text-sm font-semibold text-foreground mb-3">Laki</h4>
+            <ul className="space-y-2">
               {footerLinks.legal.map((link) => (
                 <li key={link.label}>
                   <a
                     href={link.href}
-                    className="text-muted-foreground hover:text-foreground transition-colors"
+                    className="text-sm text-muted-foreground hover:text-foreground transition-colors"
                   >
                     {link.label}
                   </a>
@@ -107,11 +107,11 @@ export const Footer = () => {
         </div>
 
         {/* Bottom bar */}
-        <div className="pt-8 border-t border-border/50 flex flex-col md:flex-row justify-between items-center gap-4">
-          <p className="text-sm text-muted-foreground">
+        <div className="pt-6 border-t border-border/50 flex flex-col md:flex-row justify-between items-center gap-2">
+          <p className="text-xs text-muted-foreground">
             © {new Date().getFullYear()} Työmaa-Luotsi. Kaikki oikeudet pidätetään.
           </p>
-          <p className="text-sm text-muted-foreground">
+          <p className="text-xs text-muted-foreground">
             Tehty 🇫🇮 Suomessa
           </p>
         </div>
