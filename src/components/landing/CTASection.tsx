@@ -20,10 +20,12 @@ export const CTASection = () => {
           
           {/* CTA Buttons */}
           <div className="flex flex-col sm:flex-row gap-3 justify-center mb-6">
-            <Button variant="hero" size="lg" className="group">
-              <Rocket className="w-5 h-5 group-hover:scale-110 transition-transform" />
-              Aloita ilmainen kokeilu
-            </Button>
+            <a href="https://tyomaa-pilotti-next-mvp-1.netlify.app/" target="_blank" rel="noopener noreferrer">
+              <Button variant="hero" size="lg" className="group">
+                <Rocket className="w-5 h-5 group-hover:scale-110 transition-transform" />
+                Aloita ilmainen kokeilu
+              </Button>
+            </a>
             <Button variant="hero-outline" size="lg">
               <Calendar className="w-5 h-5" />
               Varaa esittely

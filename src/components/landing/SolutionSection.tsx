@@ -49,7 +49,7 @@ const features = [
 
 export const SolutionSection = () => {
   return (
-    <section id="ominaisuudet" className="py-12 lg:py-20 relative">
+    <section id="ominaisuudet" className="py-8 lg:py-12 relative -mt-8 lg:-mt-12">
       {/* Background glow */}
       <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-primary/5 rounded-full blur-3xl pointer-events-none" />
       

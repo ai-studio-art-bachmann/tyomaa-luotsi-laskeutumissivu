@@ -115,9 +115,11 @@ export const PricingSection = () => {
               </ul>
               
               {/* CTA */}
-              <Button variant={plan.variant} size="default" className="w-full">
-                {plan.cta}
-              </Button>
+              <a href="https://tyomaa-pilotti-next-mvp-1.netlify.app/" target="_blank" rel="noopener noreferrer">
+                <Button variant={plan.variant} size="default" className="w-full">
+                  {plan.cta}
+                </Button>
+              </a>
             </div>
           ))}
         </div>
