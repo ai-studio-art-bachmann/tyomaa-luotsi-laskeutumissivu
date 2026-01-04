@@ -1,0 +1,126 @@
+import { Button } from "@/components/ui/button";
+import { Play, Calendar, Check, Star } from "lucide-react";
+
+export const HeroSection = () => {
+  return (
+    <section className="relative min-h-screen flex items-center pt-20 lg:pt-24 overflow-hidden">
+      {/* Background gradient */}
+      <div className="absolute inset-0 hero-gradient" />
+      <div className="absolute top-1/4 left-1/4 w-96 h-96 bg-primary/10 rounded-full blur-3xl" />
+      <div className="absolute bottom-1/4 right-1/4 w-80 h-80 bg-secondary/10 rounded-full blur-3xl" />
+      
+      <div className="section-container relative z-10 py-12 lg:py-20">
+        <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+          {/* Left Content */}
+          <div className="space-y-8">
+            {/* Trust Badge */}
+            <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-surface/60 backdrop-blur-sm border border-border/50 text-sm">
+              <Star className="w-4 h-4 text-yellow-500 fill-yellow-500" />
+              <span className="text-muted-foreground">
+                Suomalainen AI-ratkaisu | Tuotantovalmis MVP | 100/100 Stakeholder-arvio
+              </span>
+            </div>
+
+            {/* Headline */}
+            <div className="space-y-4">
+              <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold leading-tight text-foreground">
+                Työmaakierrokset ja työvoimapyynnöt valmiina
+                <span className="block gradient-text-green mt-2">
+                  ilman kirjoittamista
+                </span>
+              </h1>
+              
+              <p className="text-lg lg:text-xl text-muted-foreground max-w-xl leading-relaxed">
+                Säästä 90% ajasta dokumentoinnissa. Työmaa-Luotsi muuttaa videosi ja puheesi rakenteisiksi raporteiksi ja työvoimatilauksiksi automaattisesti.
+              </p>
+            </div>
+
+            {/* CTA Buttons */}
+            <div className="flex flex-col sm:flex-row gap-4">
+              <Button variant="hero" size="xl" className="group">
+                <Play className="w-5 h-5 group-hover:scale-110 transition-transform" />
+                Katso 2 min demo
+              </Button>
+              <Button variant="hero-outline" size="xl">
+                <Calendar className="w-5 h-5" />
+                Varaa esittely
+              </Button>
+            </div>
+
+            {/* Trust Indicators */}
+            <div className="flex flex-wrap gap-6 pt-4">
+              <div className="flex items-center gap-2 text-sm text-muted-foreground">
+                <Check className="w-5 h-5 text-primary" />
+                GDPR-yhteensopiva
+              </div>
+              <div className="flex items-center gap-2 text-sm text-muted-foreground">
+                <Check className="w-5 h-5 text-primary" />
+                Suomen kieli natiivisti
+              </div>
+            </div>
+          </div>
+
+          {/* Right Content - App Mockup */}
+          <div className="relative hidden lg:block">
+            <div className="relative">
+              {/* Phone mockup */}
+              <div className="glass-card p-6 rounded-3xl glow-primary-sm">
+                <div className="bg-surface rounded-2xl p-4 space-y-4">
+                  {/* Status bar */}
+                  <div className="flex justify-between items-center text-xs text-muted-foreground px-2">
+                    <span>9:41</span>
+                    <div className="flex gap-1">
+                      <div className="w-1.5 h-1.5 rounded-full bg-muted-foreground" />
+                      <div className="w-1.5 h-1.5 rounded-full bg-muted-foreground" />
+                      <div className="w-1.5 h-1.5 rounded-full bg-muted-foreground/50" />
+                    </div>
+                  </div>
+                  
+                  {/* Main content */}
+                  <div className="bg-card rounded-xl p-6 text-center space-y-4">
+                    <div className="w-16 h-16 mx-auto bg-primary/20 rounded-full flex items-center justify-center">
+                      <Play className="w-8 h-8 text-primary fill-primary" />
+                    </div>
+                    <div>
+                      <h3 className="text-lg font-semibold text-foreground">Tallenna kierros</h3>
+                      <p className="text-sm text-primary mt-1">Paina aloittaaksesi</p>
+                    </div>
+                  </div>
+                  
+                  {/* Stats cards */}
+                  <div className="grid grid-cols-2 gap-3">
+                    <div className="bg-card rounded-lg p-4">
+                      <div className="flex items-center gap-2 mb-2">
+                        <div className="w-8 h-8 bg-primary/20 rounded-lg flex items-center justify-center">
+                          <span className="text-xs">🤖</span>
+                        </div>
+                        <span className="text-sm font-medium text-foreground">AI-analyysi</span>
+                      </div>
+                      <p className="text-xs text-muted-foreground">Valmis 1-2 min</p>
+                    </div>
+                    <div className="bg-card rounded-lg p-4">
+                      <div className="text-2xl font-bold text-primary">90%</div>
+                      <p className="text-xs text-muted-foreground">Ajansäästö</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              
+              {/* Floating card */}
+              <div className="absolute -right-4 top-1/3 glass-card p-4 rounded-xl animate-float">
+                <div className="flex items-center gap-3">
+                  <div className="w-10 h-10 bg-surface rounded-lg" />
+                  <div>
+                    <p className="text-sm font-medium text-foreground">Kalasatama-kohde</p>
+                    <p className="text-xs text-primary">Kriittisiä havaintoja</p>
+                  </div>
+                  <span className="text-xs text-muted-foreground ml-4">Tänään</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+};
