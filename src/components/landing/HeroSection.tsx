@@ -42,7 +42,7 @@ export const HeroSection = () => {
             <div className="flex flex-col sm:flex-row gap-3 justify-center lg:justify-start">
               <Button variant="hero" size="lg" className="group" onClick={openSlideshow}>
                 <Presentation className="w-5 h-5 group-hover:scale-110 transition-transform" />
-                Katso esittely
+                Näe toiminnassa
               </Button>
               <Button variant="hero-outline" size="lg" onClick={openModal}>
                 <Calendar className="w-5 h-5" />
