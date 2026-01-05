@@ -11,26 +11,31 @@ import { CTASection } from "@/components/landing/CTASection";
 import { Footer } from "@/components/landing/Footer";
 import { BookingModalProvider } from "@/contexts/BookingModalContext";
 import { BookingModal } from "@/components/landing/BookingModal";
+import { SlideshowProvider } from "@/contexts/SlideshowContext";
+import { SlideshowModal } from "@/components/landing/SlideshowModal";
 
 const Index = () => {
   return (
     <BookingModalProvider>
-      <div className="min-h-screen bg-background">
-        <Navbar />
-        <main>
-          <HeroSection />
-          <ProblemSection />
-          <SolutionSection />
-          <HowItWorksSection />
-          <BenefitsSection />
-          <DemoSection />
-          <PricingSection />
-          <FAQSection />
-          <CTASection />
-        </main>
-        <Footer />
-        <BookingModal />
-      </div>
+      <SlideshowProvider>
+        <div className="min-h-screen bg-background">
+          <Navbar />
+          <main>
+            <HeroSection />
+            <ProblemSection />
+            <SolutionSection />
+            <HowItWorksSection />
+            <BenefitsSection />
+            <DemoSection />
+            <PricingSection />
+            <FAQSection />
+            <CTASection />
+          </main>
+          <Footer />
+          <BookingModal />
+          <SlideshowModal />
+        </div>
+      </SlideshowProvider>
     </BookingModalProvider>
   );
 };

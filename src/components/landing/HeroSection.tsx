@@ -1,9 +1,11 @@
 import { Button } from "@/components/ui/button";
-import { Play, Calendar, Check, Star } from "lucide-react";
+import { Presentation, Calendar, Check, Star, Play } from "lucide-react";
 import { useBookingModal } from "@/contexts/BookingModalContext";
+import { useSlideshow } from "@/contexts/SlideshowContext";
 
 export const HeroSection = () => {
   const { openModal } = useBookingModal();
+  const { openSlideshow } = useSlideshow();
 
   return (
     <section className="relative min-h-[85vh] lg:min-h-screen flex items-center pt-20 lg:pt-20 overflow-hidden">
@@ -38,9 +40,9 @@ export const HeroSection = () => {
 
             {/* CTA Buttons */}
             <div className="flex flex-col sm:flex-row gap-3 justify-center lg:justify-start">
-              <Button variant="hero" size="lg" className="group">
-                <Play className="w-5 h-5 group-hover:scale-110 transition-transform" />
-                Katso 2 min demo
+              <Button variant="hero" size="lg" className="group" onClick={openSlideshow}>
+                <Presentation className="w-5 h-5 group-hover:scale-110 transition-transform" />
+                Katso esittely
               </Button>
               <Button variant="hero-outline" size="lg" onClick={openModal}>
                 <Calendar className="w-5 h-5" />
