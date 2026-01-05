@@ -1,4 +1,5 @@
 import { Mountain, Linkedin, Twitter } from "lucide-react";
+import { Link } from "react-router-dom";
 
 const footerLinks = {
   product: [
@@ -14,9 +15,8 @@ const footerLinks = {
     { label: "Blogi", href: "#" },
   ],
   legal: [
-    { label: "Tietosuojakäytäntö", href: "#" },
+    { label: "Tietosuojakäytäntö", href: "/tietosuoja", isRoute: true },
     { label: "Käyttöehdot", href: "#" },
-    { label: "Evästekäytäntö", href: "#" },
   ],
 };
 
@@ -94,12 +94,21 @@ export const Footer = () => {
             <ul className="space-y-2">
               {footerLinks.legal.map((link) => (
                 <li key={link.label}>
-                  <a
-                    href={link.href}
-                    className="text-sm text-muted-foreground hover:text-foreground transition-colors"
-                  >
-                    {link.label}
-                  </a>
+                  {'isRoute' in link && link.isRoute ? (
+                    <Link
+                      to={link.href}
+                      className="text-sm text-muted-foreground hover:text-foreground transition-colors"
+                    >
+                      {link.label}
+                    </Link>
+                  ) : (
+                    <a
+                      href={link.href}
+                      className="text-sm text-muted-foreground hover:text-foreground transition-colors"
+                    >
+                      {link.label}
+                    </a>
+                  )}
                 </li>
               ))}
             </ul>

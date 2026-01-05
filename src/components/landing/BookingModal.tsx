@@ -3,6 +3,7 @@ import { Calendar, X, Mail, CheckCircle, Loader2 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { useBookingModal } from "@/contexts/BookingModalContext";
 import { supabase } from "@/integrations/supabase/client";
+import { Link } from "react-router-dom";
 
 export const BookingModal = () => {
   const { isOpen, closeModal } = useBookingModal();
@@ -12,7 +13,9 @@ export const BookingModal = () => {
   const [isSubmitted, setIsSubmitted] = useState(false);
   const [error, setError] = useState("");
   const [submittedEmail, setSubmittedEmail] = useState("");
+  const [consentGiven, setConsentGiven] = useState(false);
 
+  // Reset state when modal closes
   // Reset state when modal closes
   useEffect(() => {
     if (!isOpen) {
@@ -22,6 +25,7 @@ export const BookingModal = () => {
         setIsLoading(false);
         setIsSubmitted(false);
         setError("");
+        setConsentGiven(false);
       }, 200);
     }
   }, [isOpen]);
@@ -47,6 +51,11 @@ export const BookingModal = () => {
 
     if (!validateEmail(email)) {
       setError("Virheellinen sähköpostiosoite");
+      return;
+    }
+
+    if (!consentGiven) {
+      setError("Hyväksy tietosuojakäytäntö jatkaaksesi");
       return;
     }
 
@@ -154,13 +163,36 @@ export const BookingModal = () => {
                 />
               </div>
 
+              {/* GDPR Consent Checkbox */}
+              <div className="flex items-start gap-3">
+                <input
+                  type="checkbox"
+                  id="consent"
+                  checked={consentGiven}
+                  onChange={(e) => setConsentGiven(e.target.checked)}
+                  className="mt-1 w-4 h-4 rounded border-border bg-surface text-primary focus:ring-primary focus:ring-2"
+                />
+                <label htmlFor="consent" className="text-sm text-muted-foreground leading-relaxed">
+                  Hyväksyn{" "}
+                  <Link 
+                    to="/tietosuoja" 
+                    target="_blank"
+                    className="text-primary hover:underline"
+                    onClick={(e) => e.stopPropagation()}
+                  >
+                    tietosuojakäytännön
+                  </Link>{" "}
+                  ja annan suostumukseni tietojeni käsittelyyn. *
+                </label>
+              </div>
+
               {/* Submit Button */}
               <Button
                 type="submit"
                 variant="hero"
                 size="lg"
                 className="w-full"
-                disabled={isLoading}
+                disabled={isLoading || !consentGiven}
               >
                 {isLoading ? (
                   <>
