@@ -9,24 +9,29 @@ import { PricingSection } from "@/components/landing/PricingSection";
 import { FAQSection } from "@/components/landing/FAQSection";
 import { CTASection } from "@/components/landing/CTASection";
 import { Footer } from "@/components/landing/Footer";
+import { BookingModalProvider } from "@/contexts/BookingModalContext";
+import { BookingModal } from "@/components/landing/BookingModal";
 
 const Index = () => {
   return (
-    <div className="min-h-screen bg-background">
-      <Navbar />
-      <main>
-        <HeroSection />
-        <ProblemSection />
-        <SolutionSection />
-        <HowItWorksSection />
-        <BenefitsSection />
-        <DemoSection />
-        <PricingSection />
-        <FAQSection />
-        <CTASection />
-      </main>
-      <Footer />
-    </div>
+    <BookingModalProvider>
+      <div className="min-h-screen bg-background">
+        <Navbar />
+        <main>
+          <HeroSection />
+          <ProblemSection />
+          <SolutionSection />
+          <HowItWorksSection />
+          <BenefitsSection />
+          <DemoSection />
+          <PricingSection />
+          <FAQSection />
+          <CTASection />
+        </main>
+        <Footer />
+        <BookingModal />
+      </div>
+    </BookingModalProvider>
   );
 };
 

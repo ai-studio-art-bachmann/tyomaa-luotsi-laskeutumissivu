@@ -1,7 +1,10 @@
 import { Button } from "@/components/ui/button";
 import { Play, Calendar, Check, Star } from "lucide-react";
+import { useBookingModal } from "@/contexts/BookingModalContext";
 
 export const HeroSection = () => {
+  const { openModal } = useBookingModal();
+
   return (
     <section className="relative min-h-[85vh] lg:min-h-screen flex items-center pt-20 lg:pt-20 overflow-hidden">
       {/* Background gradient */}
@@ -39,7 +42,7 @@ export const HeroSection = () => {
                 <Play className="w-5 h-5 group-hover:scale-110 transition-transform" />
                 Katso 2 min demo
               </Button>
-              <Button variant="hero-outline" size="lg">
+              <Button variant="hero-outline" size="lg" onClick={openModal}>
                 <Calendar className="w-5 h-5" />
                 Varaa esittely
               </Button>

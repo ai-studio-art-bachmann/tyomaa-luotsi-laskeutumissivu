@@ -1,7 +1,10 @@
 import { Button } from "@/components/ui/button";
 import { Rocket, Calendar, Check } from "lucide-react";
+import { useBookingModal } from "@/contexts/BookingModalContext";
 
 export const CTASection = () => {
+  const { openModal } = useBookingModal();
+
   return (
     <section className="py-12 lg:py-20 relative overflow-hidden">
       {/* Background gradients */}
@@ -26,7 +29,7 @@ export const CTASection = () => {
                 Aloita ilmainen kokeilu
               </Button>
             </a>
-            <Button variant="hero-outline" size="lg">
+            <Button variant="hero-outline" size="lg" onClick={openModal}>
               <Calendar className="w-5 h-5" />
               Varaa esittely
             </Button>
