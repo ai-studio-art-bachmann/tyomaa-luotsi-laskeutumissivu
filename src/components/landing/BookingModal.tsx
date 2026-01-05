@@ -2,6 +2,7 @@ import { useState, useEffect } from "react";
 import { Calendar, X, Mail, CheckCircle, Loader2 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { useBookingModal } from "@/contexts/BookingModalContext";
+import { supabase } from "@/integrations/supabase/client";
 
 export const BookingModal = () => {
   const { isOpen, closeModal } = useBookingModal();
@@ -52,11 +53,25 @@ export const BookingModal = () => {
     setIsLoading(true);
     setSubmittedEmail(email);
 
-    // Simulate API call
-    await new Promise((resolve) => setTimeout(resolve, 2000));
+    try {
+      const { error } = await supabase.functions.invoke('send-waitlist-notification', {
+        body: { email, company: company || undefined }
+      });
 
-    setIsLoading(false);
-    setIsSubmitted(true);
+      if (error) {
+        console.error("Error sending notification:", error);
+        setError("Lähetys epäonnistui. Yritä uudelleen.");
+        setIsLoading(false);
+        return;
+      }
+
+      setIsLoading(false);
+      setIsSubmitted(true);
+    } catch (err) {
+      console.error("Error:", err);
+      setError("Lähetys epäonnistui. Yritä uudelleen.");
+      setIsLoading(false);
+    }
   };
 
   if (!isOpen) return null;

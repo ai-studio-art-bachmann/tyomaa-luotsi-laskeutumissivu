@@ -1,1 +1,4 @@
 project_id = "knqdamqpgzyvqaztkqfm"
+
+[functions.send-waitlist-notification]
+verify_jwt = false
